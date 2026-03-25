@@ -1,36 +1,123 @@
-# Sales Analysis & Forecasting
+# Análisis de Ventas y Modelado Predictivo
 
-## Project Overview
-This project analyzes historical sales data from a consumer goods company to evaluate commercial performance and develop predictive capabilities. The objective was to transform raw transactional data into strategic insights that support decision-making and future sales planning.
+De Literatura a Ciencia de Datos.  
+Trabajo donde la estrategia, la creatividad y la analítica convergen.
 
-## Data Context
-The dataset includes historical sales records, product-level performance metrics, pricing variables, and aggregated commercial indicators.
+---
 
-## Tools & Technologies
-- Python (data preparation, clustering, forecasting)
-- SQL Server (relational data modeling and queries)
-- Power BI (interactive dashboard and business visualization)
+## Descripción
 
-## Methodology
-The project followed an end-to-end analytical workflow:
-1. Data cleaning and consolidation.
-2. Exploratory data analysis and commercial performance evaluation.
-3. Product segmentation using K-Means clustering.
-4. Relational database modeling in SQL.
-5. Time series forecasting using ARIMA/SARIMA models.
-6. Visualization of key performance indicators through Power BI dashboards.
+Este proyecto desarrolla un flujo completo de análisis de datos, desde la preparación y limpieza hasta la visualización y modelado.
 
-## Key Outcomes
-- Identification of high- and low-performing product segments.
-- Structured commercial database model for analysis.
-- Forecasting models to project future sales trends.
-- Business-oriented insights to support strategic planning.
+El objetivo es transformar datos de ventas en información estructurada que permita entender el comportamiento del negocio, identificar patrones y construir modelos analíticos.
 
-## Architecture Overview
+---
 
-This project follows a layered analytical architecture:
+## Dataset
+https://drive.google.com/drive/folders/1JlcHQcH13W_4ftzciArXNhtTFyMpEry7?usp=sharing
 
-1. Data Layer → Structured dataset (star schema)
-2. SQL Layer → Database modeling and ETL
-3. Python Layer → Data analysis, clustering, and forecasting
-4. BI Layer → Executive dashboard visualization in Power BI
+El análisis se basa en múltiples tablas:
+
+- FACT_SALES → ventas (122,002 registros)
+- DIM_PRODUCT → información de productos
+- DIM_SEGMENT → segmentación
+- DIM_CATEGORY → categorías
+- DIM_CALENDAR → información temporal
+
+---
+
+## Metodología
+
+### 1. ETL y modelado en SQL Server
+
+- Creación de base de datos
+- Definición de tablas limpias (DIM y FACT)
+- Uso de BULK INSERT para carga de datos
+- Validación de registros (SELECT, COUNT)
+- Separación de tablas staging y finales
+
+---
+
+### 2. Limpieza y transformación (Python)
+
+- Carga de datos desde CSV y Excel  
+- Validación estructural (`.info()`, `.describe()`)  
+- Manejo de valores nulos  
+- Eliminación de duplicados  
+- Filtrado de datos inválidos (ventas ≤ 0)  
+- Integración de tablas  
+
+---
+
+### 3. Análisis exploratorio (EDA)
+
+- Distribución de ventas  
+- Comparación por categoría, segmento y región  
+- Identificación de outliers  
+- Tendencias temporales  
+
+---
+
+### 4. Segmentación de datos
+
+- Agrupación por producto y región  
+- Codificación de variables categóricas  
+- Escalado de variables  
+- Preparación de dataset para análisis  
+
+---
+
+### 5. Modelado de series de tiempo
+
+- Conversión a formato temporal  
+- Agregación semanal  
+- Detección de outliers (IQR)  
+- Corrección mediante interpolación  
+- División en entrenamiento y prueba  
+
+---
+
+### 6. Visualización (Power BI)
+
+- KPIs de ventas  
+- Tendencias temporales  
+- Análisis por categoría  
+- Mapa geográfico  
+- Filtros interactivos  
+
+---
+
+## Hallazgos principales
+
+- Las ventas presentan variabilidad con picos puntuales  
+- Se detectaron valores atípicos que afectan el análisis  
+- Existe concentración de ventas en ciertos productos  
+- La estructura temporal permite modelado predictivo  
+- La integración de datos permite análisis multidimensional  
+
+---
+
+## Tecnologías utilizadas
+
+- SQL Server  
+- Python (Pandas, NumPy, Scikit-learn)  
+- Power BI  
+
+---
+
+## Contenido del proyecto
+
+En este repositorio encontrarás:
+
+- Scripts SQL (ETL y modelado de datos)  
+- Scripts de limpieza y transformación (Python)  
+- Análisis exploratorio  
+- Modelado y preparación de datos  
+- Dashboard en Power BI  
+
+---
+
+## Autor
+
+Emmanuel Mata  
+📩 emmanuelmata111@gmail.com
